@@ -1,5 +1,4 @@
-ADHD 14-year-old making funky fun projects.
-Owner of the [1B2T eaglercraft server](https://1b2t.my.canva.site) and creator of the most popular cloaked vanilla Eaglercraft Launcher.
+Just a guy who likes to code in his free time. I specialize in Java, HTML, JS, all C languages, Shell, and TypeScript
 
 <img src="https://ghstats.dev/api/card?username=PlanetDogeCodes&border_radius=50" alt="GitHub Stats Card" />
 
