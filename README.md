@@ -1,4 +1,5 @@
-Just a guy who likes to code in his free time. I specialize in Java, HTML, JS, all C languages, Shell, and TypeScript
+Just a guy who likes to code in his free time. 
+I specialize in Java, HTML, JS, all C languages, Shell, and TypeScript. Not a Linux user tho.
 
 <img src="https://ghstats.dev/api/card?username=PlanetDogeCodes&border_radius=50" alt="GitHub Stats Card" />
 
